@@ -8,7 +8,6 @@ create table author (
         primary key (id)
     ) engine=InnoDB;
 
-
 create table author_seq (
        next_val bigint
     ) engine=InnoDB;
